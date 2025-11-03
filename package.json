@@ -1,0 +1,29 @@
+{
+  "name": "telegram-stories-bot",
+  "version": "1.0.0",
+  "description": "Telegram Userbot for monitoring stories",
+  "main": "index.js",
+  "scripts": {
+  "start": "node index.js",
+    "dev": "nodemon index.js",
+    "check-config": "node check-config.js",
+    "setup": "node setup.js"
+  },
+  "keywords": [
+    "telegram",
+    "userbot",
+    "stories",
+    "monitoring"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "input": "^1.0.1",
+    "telegram": "^2.26.22",
+    "winston": "^3.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
